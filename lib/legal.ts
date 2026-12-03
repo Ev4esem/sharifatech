@@ -9,11 +9,9 @@ export const legal = {
   ogrnip: "326050000080513",
   address:
     "367018, Республика Дагестан, г. Махачкала, ул. Лаптиева, д. 57в, кв. 72",
-  // TODO: заменить на телефон из записи D-U-N-S (display — как показывать,
-  // href — номер для ссылки tel:, только цифры и «+»)
   phone: {
-    display: "[телефон из записи D-U-N-S]",
-    href: "",
+    display: "+7 928 583-53-96",
+    href: "+79285835396",
   },
   email: "rashid.magomedov.official@gmail.com",
 } as const;
