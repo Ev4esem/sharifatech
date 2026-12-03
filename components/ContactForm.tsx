@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 
 const CONTACT_EMAIL = "rashid.magomedov.official@gmail.com";
@@ -114,6 +115,18 @@ export function ContactForm() {
             </span>
           )}
         </div>
+
+        <p className="text-xs text-muted">
+          Отправляя заявку, вы соглашаетесь на обработку персональных данных
+          в соответствии с{" "}
+          <Link
+            href="/privacy"
+            className="underline decoration-border underline-offset-4 transition-colors hover:text-foreground hover:decoration-accent"
+          >
+            политикой конфиденциальности
+          </Link>
+          .
+        </p>
       </div>
     </form>
   );
